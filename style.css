@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0d0d14;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: #1b2138;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(247, 201, 72, 0.08);
+}
+
+header h1 {
+    color: #f7c948;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-titulo {
+    height: 40px;
+    width: auto;
+}
+
+#campoBusca {
+    padding: 10px 18px;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    width: 250px;
+    font-size: 1rem;
+    background: #0d0d14;
+    color: #e0e0e0;
+    outline: none;
+    transition: 0.3s;
+}
+
+#campoBusca:focus {
+    border-color: #f7c948;
+    background: #13131f;
+    box-shadow: 0 0 15px rgba(247, 201, 72, 0.15);
+}
+
+#campoBusca::placeholder {
+    color: #666;
+}
+
+#listaHerois {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.cartao-heroi {
+    background: #1b2138;
+    border-radius: 12px;
+    padding: 18px 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.25s, box-shadow 0.25s, border 0.25s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(247, 201, 72, 0.05);
+}
+
+.cartao-heroi:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(247, 201, 72, 0.15);
+    border-color: rgba(247, 201, 72, 0.2);
+}
+
+.cartao-heroi img {
+    width: 100%;
+    max-width: 120px;
+    height: auto;
+    border-radius: 50%;
+    background: #0d0d14;
+    padding: 5px;
+    margin-bottom: 12px;
+    border: 2px solid rgba(247, 201, 72, 0.1);
+    transition: border 0.3s;
+}
+
+.cartao-heroi:hover img {
+    border-color: #f7c948;
+}
+
+.cartao-heroi h3 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+    color: #f0f0f0;
+}
+
+.cartao-heroi .funcao {
+    font-size: 0.75rem;
+    background: #0d0d14;
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 20px;
+    color: #f7c948;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(247, 201, 72, 0.15);
+}
+
+.container-carregamento {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+}
+
+.spinner {
+    width: 55px;
+    height: 55px;
+    border: 5px solid #1b2138;
+    border-top-color: #f7c948;
+    border-radius: 50%;
+    animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+    to { transform: rotate(360deg); }
+}
+
+.container-carregamento p {
+    margin-top: 18px;
+    color: #888;
+    font-size: 1rem;
+}
+
+.erro {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px 20px;
+    font-size: 1.2rem;
+    color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.06);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 107, 107, 0.15);
+}
+
+.erro::before {
+    content: '⚠️ ';
+}
+
+.sem-resultados {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px 20px;
+    font-size: 1.2rem;
+    color: #888;
+    background: #1b2138;
+    border-radius: 12px;
+    border: 1px dashed rgba(247, 201, 72, 0.15);
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+    #campoBusca {
+        width: 100%;
+    }
+    #listaHerois {
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        gap: 15px;
+    }
+    .cartao-heroi img {
+        max-width: 90px;
+    }
+}
