@@ -10,6 +10,8 @@ body {
     color: #e0e0e0;
     min-height: 100vh;
     padding: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 header {
@@ -64,6 +66,7 @@ header h1 {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
     gap: 25px;
+    flex: 1;
 }
 
 .cartao-heroi {
@@ -172,6 +175,72 @@ header h1 {
     border: 1px dashed rgba(247, 201, 72, 0.15);
 }
 
+/* ----- RODAPÉ ----- */
+footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid rgba(247, 201, 72, 0.15);
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-content p {
+    color: #aaa;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+}
+
+.botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.btn-api {
+    background: #1b2138;
+    color: #f7c948;
+    border-color: #f7c948;
+}
+
+.btn-api:hover {
+    background: #f7c948;
+    color: #0d0d14;
+    transform: scale(1.05);
+}
+
+.btn-repo {
+    background: #f7c948;
+    color: #0d0d14;
+}
+
+.btn-repo:hover {
+    background: #0d0d14;
+    color: #f7c948;
+    border-color: #f7c948;
+    transform: scale(1.05);
+}
+
+/* ----- RESPONSIVIDADE ----- */
 @media (max-width: 600px) {
     header {
         flex-direction: column;
@@ -187,5 +256,14 @@ header h1 {
     }
     .cartao-heroi img {
         max-width: 90px;
+    }
+    .botoes {
+        flex-direction: column;
+        align-items: center;
+    }
+    .btn {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
     }
 }
