@@ -86,8 +86,9 @@ function renderizarListaHerois(container, herois) {
         funcao.textContent = heroi.funcao || heroi.role || 'N/A';
         cartao.appendChild(funcao);
 
+        // Alerta sem o ID (agora mostra apenas Nome e Função)
         cartao.addEventListener('click', () => {
-            alert(`Herói: ${heroi.nome || heroi.name}\nFunção: ${heroi.funcao || heroi.role}\nID: ${heroi.id || heroi.key}`);
+            alert(`Herói: ${heroi.nome || heroi.name}\nFunção: ${heroi.funcao || heroi.role}`);
         });
 
         container.appendChild(cartao);
