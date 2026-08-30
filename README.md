@@ -8,7 +8,7 @@
 
 ## Apresentação do Projeto
 
-Este projeto consiste em uma aplicação web client-side voltada para a listagem e filtragem dos heróis do jogo Overwatch. A interface consome a API pública **OverFast API** e foi construída com foco em boas práticas de UX/UI, manipulação eficiente do DOM e resiliência no consumo de serviços assíncronos.
+Este projeto consiste em uma aplicação web client-side voltada para a listagem e filtragem dos heróis do jogo Overwatch. A interface consome a API pública **OverFast API** e foi construída para fins educacionais.
 
 ---
 
