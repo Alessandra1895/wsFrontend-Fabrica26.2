@@ -1,0 +1,16 @@
+{
+  "name": "ws-frontend-fabrica26-2",
+  "version": "1.0.0",
+  "description": "Explorador de Heróis do Overwatch",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": ["overwatch", "heroes"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
